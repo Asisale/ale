@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\AshishApp1\AshishApp1\bin\Debug\net8.0\AshishApp1.exe
+C:\Users\user\source\repos\AshishApp1\AshishApp1\bin\Debug\net8.0\AshishApp1.deps.json
+C:\Users\user\source\repos\AshishApp1\AshishApp1\bin\Debug\net8.0\AshishApp1.runtimeconfig.json
+C:\Users\user\source\repos\AshishApp1\AshishApp1\bin\Debug\net8.0\AshishApp1.dll
+C:\Users\user\source\repos\AshishApp1\AshishApp1\bin\Debug\net8.0\AshishApp1.pdb
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.AssemblyInfo.cs
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.dll
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\refint\AshishApp1.dll
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.pdb
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\AshishApp1.genruntimeconfig.cache
+C:\Users\user\source\repos\AshishApp1\AshishApp1\obj\Debug\net8.0\ref\AshishApp1.dll
